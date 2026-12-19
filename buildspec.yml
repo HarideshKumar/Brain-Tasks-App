@@ -4,8 +4,8 @@ phases:
   pre_build:
     commands:
       - echo Logging in to Amazon ECR
-      - aws ecr get-login-password --region ap-south-2 | docker login --username AWS --password-stdin 553244629377.dkr.ecr.ap-south-2.amazonaws.com
-      - REPOSITORY_URI=553244629377.dkr.ecr.ap-south-2.amazonaws.com/brain-tasks-app
+      - aws ecr get-login-password --region ap-south-2 | docker login --username AWS --password-stdin 552344629377.dkr.ecr.ap-south-2.amazonaws.com
+      - REPOSITORY_URI=552344629377.dkr.ecr.ap-south-2.amazonaws.com/brain-tasks-app
       - IMAGE_TAG=v1
 
   build:
