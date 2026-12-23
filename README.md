@@ -1,6 +1,6 @@
-GUVI DevOps Final Project 1 – Brain-Tasks-App (MindTrack)
+**GUVI DevOps Final Project 1 – Brain-Tasks-App (MindTrack)**
 
-1. Project Overview
+**1. Project Overview**
 
 Brain-Tasks-App (MindTrack) is a React-based task management application deployed using AWS cloud infrastructure and DevOps practices.
 
@@ -8,7 +8,7 @@ This project demonstrates application containerization, CI/CD workflow implement
 
 The objective is to automate the application build and deployment process while applying cloud-native deployment practices.
 
-2. Project Objectives
+**2. Project Objectives**
 
 - Deploy a React application in a cloud environment.
 - Containerize the application using Docker.
@@ -19,7 +19,7 @@ The objective is to automate the application build and deployment process while 
 - Expose the application through a Kubernetes LoadBalancer.
 - Gain practical experience with AWS, Docker, Kubernetes, and CI/CD automation.
 
-3. Technologies Used
+**3. Technologies Used**
 
 Technology| Purpose
 Amazon Web Services (AWS)| Cloud infrastructure and deployment platform
@@ -33,7 +33,7 @@ Kubernetes| Container orchestration
 AWS IAM| Identity and access management
 YAML| Build and Kubernetes configuration
 
-4. Project Architecture
+**4. Project Architecture**
 
 GitHub Repository
        |
@@ -61,7 +61,7 @@ Kubernetes LoadBalancer Service
        v
 User Browser
 
-5. AWS Infrastructure Details
+**5. AWS Infrastructure Details**
 
 Configuration| Details
 AWS Region| ap-south-2 (Hyderabad)
@@ -72,7 +72,7 @@ Kubernetes Deployment Manifest| deployment.yaml
 Kubernetes Service Manifest| service.yaml
 CodeBuild Configuration| buildspec.yml
 
-6. GitHub Repository
+**6. GitHub Repository**
 
 Repository URL:
 
@@ -101,7 +101,7 @@ deployment.yaml| Defines Kubernetes Deployment resources
 service.yaml| Defines Kubernetes Service configuration
 README.md| Project documentation
 
-7. CI/CD Pipeline Workflow
+**7. CI/CD Pipeline Workflow**
 
 The CI/CD pipeline is designed to follow this workflow:
 
@@ -114,7 +114,7 @@ The CI/CD pipeline is designed to follow this workflow:
 7. Kubernetes manifests are applied to deploy the application.
 8. The application is exposed through a LoadBalancer service.
 
-8. Docker and Amazon ECR
+**8. Docker and Amazon ECR**
 
 Docker is used to package the application into a container image.
 
@@ -122,14 +122,13 @@ Amazon ECR provides a private repository for storing and managing the Docker ima
 
 ECR Configuration
 
-Configuration| Value
-Repository Name| brain-tasks-app
-AWS Region| ap-south-2
-Image Tag| v1
+- Repository Name: "brain-tasks-app"
+- AWS Region: "ap-south-2"
+- Image Tag: "v1"
 
 The container image is built using the Dockerfile and pushed to Amazon ECR as part of the build workflow.
 
-9. Kubernetes Deployment
+**9. Kubernetes Deployment**
 
 Amazon EKS is used to manage the Kubernetes application deployment.
 
@@ -159,7 +158,7 @@ Application URL:
 
 Note: The endpoint is accessible only while the associated AWS resources are active and the application is successfully deployed.
 
-11. Prerequisites
+**11. Prerequisites**
 
 The following tools and access are required to reproduce the deployment:
 
@@ -173,14 +172,15 @@ The following tools and access are required to reproduce the deployment:
 - AWS CodeBuild and CodePipeline access
 - IAM permissions for ECR and EKS operations
 
-12. Deployment Procedure
+**12. Deployment Procedure**
 
-Step 1: Clone the Repository
+**Step 1: Clone the Repository**
 
 git clone https://github.com/HarideshKumar/Brain-Tasks-App.git
+
 cd Brain-Tasks-App
 
-Step 2: Configure AWS CLI
+**Step 2: Configure AWS CLI**
 
 aws configure
 
@@ -188,40 +188,40 @@ Configure the AWS Region:
 
 ap-south-2
 
-Step 3: Authenticate with Amazon ECR
+**Step 3: Authenticate with Amazon ECR**
 
 Replace "<AWS_ACCOUNT_ID>" with your AWS account ID.
 
 aws ecr get-login-password --region ap-south-2 | docker login --username AWS --password-stdin <AWS_ACCOUNT_ID>.dkr.ecr.ap-south-2.amazonaws.com
 
-Step 4: Build and Push the Docker Image
+**Step 4: Build and Push the Docker Image**
 
 Build the application image using the Dockerfile and push it to the Amazon ECR repository.
 
-Step 5: Configure EKS Access
+**Step 5: Configure EKS Access**
 
 Update the Kubernetes configuration to connect to the EKS cluster:
 
 aws eks update-kubeconfig --region ap-south-2 --name brain-tasks-cluster
 
-Step 6: Deploy Kubernetes Resources
+**Step 6: Deploy Kubernetes Resources**
 
 Apply the deployment and service manifests:
 
 kubectl apply -f deployment.yaml -f service.yaml
 
-Step 7: Verify Kubernetes Resources
+**Step 7: Verify Kubernetes Resources**
 
 kubectl get nodes
 kubectl get deployments
 kubectl get pods
 kubectl get services
 
-Step 8: Access the Application
+**Step 8: Access the Application**
 
 Retrieve the LoadBalancer endpoint from the Kubernetes Service output and access the application using a browser.
 
-13. Troubleshooting
+**13. Troubleshooting**
 
 Issue| Possible Cause| Resolution
 CodeBuild deployment authorization failure| Pipeline action role lacks EKS access| Configure the required EKS access entry and permissions
@@ -230,12 +230,12 @@ Application not accessible| LoadBalancer or application configuration issue| Ver
 Kubernetes deployment failure| Invalid manifest or image reference| Validate YAML and verify image URI
 Pods not running| Image pull or resource issue| Inspect Pod events and logs using kubectl
 
-14. Project Outcome
+**14. Project Outcome**
 
 This project provides hands-on experience with AWS cloud infrastructure, Docker containerization, Amazon ECR, Amazon EKS, Kubernetes deployment, and CI/CD automation using AWS CodeBuild and CodePipeline.
 
 It also helps develop practical skills in IAM access management, cloud deployment configuration, container orchestration, and application troubleshooting.
 
-15. Screenshots and Evidence
+**15. Screenshots and Evidence**
 
 Project screenshots and deployment evidence are included in the final project report.
