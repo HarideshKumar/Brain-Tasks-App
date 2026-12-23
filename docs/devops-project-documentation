@@ -1,1 +1,18 @@
-GUVI DevOps Final Project 1 - MindTrack Project Report
+# MindTrack – Brain-Tasks-App | GUVI DevOps Final Project 1
+
+## Project Documentation
+
+This directory contains the comprehensive project report for **MindTrack (Brain-Tasks-App)**, developed as part of GUVI's DevOps Final Project 1.
+
+The documentation covers the end-to-end implementation of a cloud-based application using AWS services and DevOps practices, including Docker containerization, Amazon EKS Kubernetes orchestration, Amazon ECR image management, AWS CodePipeline, AWS CodeBuild, and CI/CD automation.
+
+It highlights the application deployment process, cloud infrastructure configuration, pipeline integration, and successful application accessibility through an AWS Elastic Load Balancer.
+
+### Project Details
+- **Project Name:** MindTrack – Brain-Tasks-App
+- **Project Type:** DevOps & Cloud Deployment
+- **Cloud Platform:** Amazon Web Services (AWS)
+- **Containerization:** Docker
+- **Orchestration:** Kubernetes (Amazon EKS)
+- **CI/CD:** AWS CodePipeline & AWS CodeBuild
+- **Purpose:** Demonstrate end-to-end DevOps implementation and cloud application deployment.
