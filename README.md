@@ -122,9 +122,10 @@ Amazon ECR provides a private repository for storing and managing the Docker ima
 
 ECR Configuration
 
-- Repository Name: "brain-tasks-app"
-- AWS Region: "ap-south-2"
-- Image Tag: "v1"
+Configuration| Value
+Repository Name| brain-tasks-app
+AWS Region| ap-south-2
+Image Tag| v1
 
 The container image is built using the Dockerfile and pushed to Amazon ECR as part of the build workflow.
 
